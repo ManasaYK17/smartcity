@@ -1,0 +1,8 @@
+Django>=4.2
+djangorestframework
+djangorestframework-simplejwt
+psycopg2-binary
+Pillow
+# tensorflow  # commented out for faster dev installs; add back for production AI
+python-dotenv
+django-cors-headers
